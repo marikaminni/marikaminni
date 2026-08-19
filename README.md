@@ -4,7 +4,7 @@ CS graduate from University of Perugia, currently working as a Junior Sysadmin /
 Starting a Master's degree in Cybersecurity at University of Perugia in September.
 
 ## 🧐 Interests
-Cybersecurity   DevOps & Automation   Web dev
+Cybersecurity &middot; DevOps & Automation &middot; Web Dev
 
 # 🛠️ Tech Stack
 **Languages:** ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
